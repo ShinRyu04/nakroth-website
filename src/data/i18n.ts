@@ -179,7 +179,7 @@ export const UI_COPY = {
       onThisPage: 'On this page',
     },
     footer: {
-      copyright: 'Nakroth by ShinRyu04. All rights reserved.',
+      copyright: 'Nakroth by ShinRyu04 & Contributors · Open Source (GNU AGPL-3.0).',
     },
   },
   id: {
@@ -360,7 +360,7 @@ export const UI_COPY = {
       onThisPage: 'Di halaman ini',
     },
     footer: {
-      copyright: 'Nakroth oleh ShinRyu04. Hak cipta dilindungi.',
+      copyright: 'Nakroth oleh ShinRyu04 & Kontributor · Open Source (GNU AGPL-3.0).',
     },
   },
   zh: {
@@ -541,7 +541,7 @@ export const UI_COPY = {
       onThisPage: '本页目录',
     },
     footer: {
-      copyright: 'Nakroth by ShinRyu04. 保留所有权利。',
+      copyright: 'Nakroth by ShinRyu04 与开源贡献者 · GNU AGPL-3.0 开源协议。',
     },
   },
 } as const;

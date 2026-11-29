@@ -177,6 +177,15 @@ export function HomePage({ locale, manifest }: HomePageProps) {
             <p className="section-desc">{t.v113.desc}</p>
           </div>
 
+          <div className="product-frame" data-reveal="" style={{ marginBottom: '36px' }}>
+            <img
+              src={assetUrl('media/nakroth-fleet.webp')}
+              alt="Nakroth Multi-Agent Fleet Fan-Out workflow across Claude Code, Antigravity (agy), and OpenCode with live File-Collision Radar and OS AI Toast notification"
+              width={1200}
+              height={750}
+            />
+          </div>
+
           <div className="studios-columns">
             {t.v113.cards.map((card, idx) => (
               <div key={card.title} className="studio-group" data-reveal="" data-reveal-delay={String(idx)}>

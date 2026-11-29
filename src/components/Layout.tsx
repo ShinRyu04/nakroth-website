@@ -137,6 +137,12 @@ export function Layout({ locale, onLocaleChange, manifest, children }: LayoutPro
             <a href={manifest.release_url} target="_blank" rel="noreferrer">
               Release {manifest.tag}
             </a>
+            <a href="https://github.com/ShinRyu04/Nakroth/blob/main/CONTRIBUTING.md" target="_blank" rel="noreferrer">
+              Contribute
+            </a>
+            <a href="https://github.com/ShinRyu04/Nakroth/blob/main/LICENSE" target="_blank" rel="noreferrer">
+              AGPL-3.0
+            </a>
             <a href="https://github.com/ShinRyu04/Nakroth/issues" target="_blank" rel="noreferrer">
               Issues
             </a>
