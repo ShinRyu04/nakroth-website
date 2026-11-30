@@ -19,6 +19,22 @@ export function ChangelogPage({ locale }: ChangelogPageProps) {
         <div className="container">
           <article className="release-entry" data-reveal="">
             <div>
+              <div className="release-version">v1.1.6</div>
+              <div className="release-date">2026-11-30</div>
+            </div>
+            <div className="release-body">
+              <h3>Universal Computer Use for All Agents, Git Worktree Fleet &amp; Chat Overhaul, Live LSP/DAP/MCP, Checkpoints Rewind &amp; Real Power Studios</h3>
+              <ul>
+                <li><strong>Universal Computer Use Engine:</strong> real PNG desktop &amp; window capture with automatic coordinate rescaling, 16 native BYOK OpenAI vision tools, enforced <code>confirm_destructive</code> safety mode, foreground &amp; matched-title <code>blocked_apps</code> guard, human cursor-override drift protection, global <code>Shift+Esc</code> / double-<code>Esc</code> kill switch, and multithreaded HTTP bridge.</li>
+                <li><strong>Clean-Room Worktree Fleet (Ctrl+2) &amp; Chat (Ctrl+3):</strong> real isolated Git worktrees, read-only Conflict Radar (<code>git merge-tree --write-tree</code>), Captain proposal approval cards, independent per-task PTYs, all-CLI + BYOK HTTP workers, persisted Chat threads with rich Markdown Artifact Preview, collapsible Editor Threads, <code>Ctrl+F</code> highlights, and Shadow Checkpoints with 1-click Rewind + Undo Rewind.</li>
+                <li><strong>Live LSP, Real DAP Debugger &amp; Live MCP Runtime:</strong> auto-start LSP + hover/sync, real DAP discovery with live Call Stack &amp; Variables, live BYOK <code>mcp_list_tools</code>/<code>mcp_call</code>, ACP <code>.mcp.json</code> forwarding, real <code>nakroth mcp-stdio</code> JSON-RPC 2.0 server, and <code>SKILL.md</code> injection honoring <code>disabled_skills</code>.</li>
+                <li><strong>Pro Editor, Git, Remote &amp; Power Studios:</strong> independent Split Editor, atomic Multi-Cursor, custom Keymap chords, all 17 Command Palette actions active, Git Branches/Stash/Diff-aware AI Commit/Scrollable Graph, interactive WSL2 &amp; SSH PTYs, Collab OT sync, live FPS statusbar, Output channel switcher, Vim Visual/word-back/macros, Creator full-token AI Labs, and real backends across all Power Studios.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article className="release-entry" data-reveal="" data-reveal-delay="1">
+            <div>
               <div className="release-version">v1.1.5</div>
               <div className="release-date">2026-11-28</div>
             </div>

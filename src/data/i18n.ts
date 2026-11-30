@@ -22,7 +22,7 @@ export const UI_COPY = {
       copied: 'Copied',
     },
     v113: {
-      title: 'Built for v1.1.5 — native depth, zero browser overhead',
+      title: 'Built for v1.1.6 — native depth, zero browser overhead',
       desc: 'Every system talks natively to your OS, your AI CLIs, and your phone without spawning a single Chromium process.',
       cards: [
         {
@@ -115,9 +115,9 @@ export const UI_COPY = {
     },
     bench: {
       title: 'Measured footprint, not marketing numbers',
-      desc: 'Recorded on Windows 11 x64 using the v1.1.5 release build. No Electron runtime, no background Chromium tabs, and no cold-boot wait on follow-up agent turns.',
+      desc: 'Recorded on Windows 11 x64 using the v1.1.6 release build. No Electron runtime, no background Chromium tabs, and no cold-boot wait on follow-up agent turns.',
       colMetric: 'Measurement',
-      colValue: 'Nakroth v1.1.5',
+      colValue: 'Nakroth v1.1.6',
       rows: [
         ['Baseline smoke RAM (--smoke-boot)', '2.6 MB'],
         ['Active IDE working set (Editor + Pro Terminal + AI)', '~15–61 MB'],
@@ -203,7 +203,7 @@ export const UI_COPY = {
       copied: 'Tersalin',
     },
     v113: {
-      title: 'Baru di v1.1.5 — kedalaman native tanpa beban browser',
+      title: 'Baru di v1.1.6 — kedalaman native tanpa beban browser',
       desc: 'Semua sistem terhubung langsung ke OS, CLI AI, dan HP Anda tanpa menjalankan satu pun proses Chromium.',
       cards: [
         {
@@ -296,9 +296,9 @@ export const UI_COPY = {
     },
     bench: {
       title: 'Angka terukur, bukan klaim brosur',
-      desc: 'Diukur langsung di Windows 11 x64 menggunakan build rilis v1.1.5. Tanpa runtime Electron, tanpa proses Chromium berlapis, dan bebas cold-boot di giliran lanjutan.',
+      desc: 'Diukur langsung di Windows 11 x64 menggunakan build rilis v1.1.6. Tanpa runtime Electron, tanpa proses Chromium berlapis, dan bebas cold-boot di giliran lanjutan.',
       colMetric: 'Pengukuran',
-      colValue: 'Nakroth v1.1.5',
+      colValue: 'Nakroth v1.1.6',
       rows: [
         ['RAM dasar (--smoke-boot)', '2.6 MB'],
         ['RAM aktif IDE (Editor + Pro Terminal + AI)', '~15–61 MB'],
@@ -384,7 +384,7 @@ export const UI_COPY = {
       copied: '已复制',
     },
     v113: {
-      title: '为 v1.1.5 而生 — 原生深度，零浏览器负担',
+      title: '为 v1.1.6 而生 — 原生深度，零浏览器负担',
       desc: '每个子系统都直接与操作系统、AI CLI 及手机原生通信，无需启动任何 Chromium 进程。',
       cards: [
         {
@@ -477,9 +477,9 @@ export const UI_COPY = {
     },
     bench: {
       title: '实测性能指标，而非宣传口号',
-      desc: '基于 Windows 11 x64 的 v1.1.5 正式版实测数据。无 Electron 运行时、无 Chromium 后台进程，后续轮次零冷启动等待。',
+      desc: '基于 Windows 11 x64 的 v1.1.6 正式版实测数据。无 Electron 运行时、无 Chromium 后台进程，后续轮次零冷启动等待。',
       colMetric: '测试项',
-      colValue: 'Nakroth v1.1.5',
+      colValue: 'Nakroth v1.1.6',
       rows: [
         ['基线启动内存 (--smoke-boot)', '2.6 MB'],
         ['活跃 IDE 内存占用 (编辑器 + 终端 + AI)', '~15–61 MB'],
