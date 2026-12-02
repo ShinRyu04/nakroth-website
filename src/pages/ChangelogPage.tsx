@@ -19,6 +19,37 @@ export function ChangelogPage({ locale }: ChangelogPageProps) {
         <div className="container">
           <article className="release-entry" data-reveal="">
             <div>
+              <div className="release-version">v1.1.8</div>
+              <div className="release-date">2026-12-03</div>
+            </div>
+            <div className="release-body">
+              <h3>AI Chat Copy &amp; Drag-Select, Compact Flat Tool Cards, Exact-Bounds Terminal Selection, Accurate Context Meter, Zero-Freeze Workers &amp; Developer Mode</h3>
+              <ul>
+                <li><strong>AI Chat Copy, Cross-Block Drag-Select, Clean Typography &amp; Inline Media:</strong> drag-select across chat messages and code blocks (<code>Ctrl+C</code> / <code>Esc</code>), 1-click Copy button on every User and AI bubble, crisp <code>12px</code> default chat typography with <code>1.5x</code> line-height, subtle left accent bars, auto-fold for long user prompts, inline Markdown/HTML images with click-to-zoom lightbox, and automatic AI Composer scroll-tracking.</li>
+                <li><strong>Compact Flat Tool Cards &amp; Visual Previews:</strong> single-line <code>10.5px</code> flat tool call rows with 1-click output copy and clickable <code>180×112</code> inline PNG thumbnails for Computer Use screenshots.</li>
+                <li><strong>Exact-Bounds Terminal Selection, OSC 52 &amp; Ctrl+F Navigation:</strong> accurate cell hit-testing from painted glyph bounds, pane-level cross-row drag-select, smart <code>Ctrl+C</code> &amp; right-click copy, <code>Shift+drag</code> override inside TUI apps, OSC 52 clipboard sync, and <code>Ctrl+F</code> match navigation (<code>Enter</code> / <code>Shift+Enter</code> + <code>▲</code>/<code>▼</code>).</li>
+                <li><strong>Accurate Context Meter, Manual /compact &amp; Zero-Freeze AI Workers:</strong> separated live per-step context occupancy from cumulative turn billing totals across all AI agents (fixing inflated readings and cache double-counting), defaulted auto-compact to OFF with a single-row <code>/compact</code> control preserving drafts, moved all CLI cold-boots and bounded shadow checkpoints off the UI thread, removed nested UI borrow crashes, and added auto-dismissing notifications.</li>
+                <li><strong>Developer Mode &amp; Clean Quit:</strong> built-in <code>--dev</code> / Settings › General Developer Mode with <code>● DEV</code> topbar pill, disk <code>assets/</code> live loader, <code>Ctrl+Shift+F5</code> 0ms runtime reload, background build &amp; hot-swap (<code>scripts/dev-watch.ps1</code>), and full background process reaping on exit.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article className="release-entry" data-reveal="" data-reveal-delay="1">
+            <div>
+              <div className="release-version">v1.1.7</div>
+              <div className="release-date">2026-12-01</div>
+            </div>
+            <div className="release-body">
+              <h3>Zero-Freeze Async AI Workers, Dynamic Model Context Windows, Live VS Code Extension Host &amp; 20+ Language Runner</h3>
+              <ul>
+                <li><strong>Zero-Freeze Persistent Claude Code &amp; Async Workers:</strong> moved Claude Code initialization and message streaming off the UI thread with dynamic model context-window discovery and UI borrow-safety guards.</li>
+                <li><strong>Live VS Code Extension Host, Ghost Text &amp; Task Runner:</strong> wired live Node Extension Host activation, Ghost Text inline AI completions, and 20+ language ConPTY task execution directly into the native GPUI editor.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article className="release-entry" data-reveal="" data-reveal-delay="1">
+            <div>
               <div className="release-version">v1.1.6</div>
               <div className="release-date">2026-11-30</div>
             </div>
@@ -158,7 +189,7 @@ export function ChangelogPage({ locale }: ChangelogPageProps) {
 
           <article className="release-entry" data-reveal="" data-reveal-delay="5">
             <div>
-              <div className="release-version">v1.1.6</div>
+              <div className="release-version">v1.1.9+</div>
               <div className="release-date">Upcoming roadmap</div>
             </div>
             <div className="release-body">
