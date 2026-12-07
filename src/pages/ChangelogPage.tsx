@@ -19,6 +19,17 @@ export function ChangelogPage({ locale }: ChangelogPageProps) {
         <div className="container">
           <article className="release-entry" data-reveal="">
             <div>
+              <div className="release-version">v1.1.9</div>
+              <div className="release-date">{c.upcoming}</div>
+            </div>
+            <div className="release-body">
+              <h3>{c.upcomingTitle}</h3>
+              <p>{c.upcomingDesc}</p>
+            </div>
+          </article>
+
+          <article className="release-entry" data-reveal="" data-reveal-delay="1">
+            <div>
               <div className="release-version">v1.1.8</div>
               <div className="release-date">2026-12-03</div>
             </div>
