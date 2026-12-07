@@ -169,9 +169,9 @@ export const UI_COPY = {
     changelogPage: {
       title: 'Changelog & Roadmap',
       desc: 'Every shipped release change alongside the upcoming engineering roadmap.',
-      upcoming: 'In development',
-      upcomingTitle: 'CLI session continuity, terminal fidelity, and review workflow',
-      upcomingDesc: 'Work in progress: restoring previous CLI sessions in Threads, dsh-TUI integration and terminal input/rendering fixes, right-side AI chat fixes, close confirmation, searchable active shortcuts, and inline diff review notes. Downloads still point to the released v1.1.8 packages.',
+      upcoming: 'Released 2026-12-07',
+      upcomingTitle: 'CLI sessions, terminal fidelity, and review workflow',
+      upcomingDesc: 'v1.1.9 restores previous CLI sessions in Threads, improves dsh-TUI terminal input and rendering, fixes the right-side AI chat, adds close confirmation and searchable shortcuts, and enables inline diff review notes. Windows, Linux, and macOS packages are available now.',
     },
     docsUi: {
       menuPrefix: 'Docs menu',
@@ -353,9 +353,9 @@ export const UI_COPY = {
     changelogPage: {
       title: 'Changelog & Roadmap',
       desc: 'Catatan rilis nyata yang sudah terpasang di binary, beserta rencana kerja versi berikutnya.',
-      upcoming: 'Dalam pengembangan',
+      upcoming: 'Dirilis 2026-12-07',
       upcomingTitle: 'Kelanjutan sesi CLI, tampilan terminal, dan alur ulasan',
-      upcomingDesc: 'Sedang dikerjakan: melanjutkan sesi CLI lama di Threads, integrasi dsh-TUI, perbaikan input dan tampilan terminal, chat AI kanan, konfirmasi penutupan, daftar pintasan aktif, dan catatan inline pada diff. Unduhan tetap menuju paket v1.1.8 yang sudah dirilis.',
+      upcomingDesc: 'v1.1.9 melanjutkan sesi CLI lama di Threads, memperbaiki input dan tampilan terminal dsh-TUI serta chat AI kanan, menambahkan konfirmasi penutupan dan pencarian pintasan, serta catatan ulasan inline pada diff. Paket Windows, Linux, dan macOS sudah tersedia.',
     },
     docsUi: {
       menuPrefix: 'Daftar Dokumentasi',
@@ -537,9 +537,9 @@ export const UI_COPY = {
     changelogPage: {
       title: '更新日志与路线图',
       desc: '记录每个已发布版本的真实改动及后续工程规划。',
-      upcoming: '开发中',
+      upcoming: '2026-12-07 发布',
       upcomingTitle: 'CLI 会话续接、终端显示与代码审阅流程',
-      upcomingDesc: '正在开发：在 Threads 中续接旧 CLI 会话、集成 dsh-TUI、修复终端输入和显示、右侧 AI 聊天、关闭确认、有效快捷键列表及差异内联批注。下载仍指向已发布的 v1.1.8 安装包。',
+      upcomingDesc: 'v1.1.9 支持在 Threads 中续接旧 CLI 会话，改进 dsh-TUI 的终端输入与显示，修复右侧 AI 聊天，新增关闭确认、快捷键搜索和差异内联批注。Windows、Linux 和 macOS 安装包现已提供。',
     },
     docsUi: {
       menuPrefix: '文档目录',
